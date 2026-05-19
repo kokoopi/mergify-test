@@ -1,12 +1,7 @@
-queue_rules:
-  - name: default
-    conditions:
-      - status-success=ci
-
 pull_request_rules:
-  - name: default
+  - name: automatic-merge
     conditions:
       - base=main
     actions:
-      queue:
-        name: default
+      merge:
+        method: merge
