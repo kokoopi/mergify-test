@@ -1,7 +1,7 @@
 pull_request_rules:
-  - name: auto-merge-a
+  - name: auto-merge-b
     conditions:
       - base=main
     actions:
       merge:
-        method: merge
+        method: squash
